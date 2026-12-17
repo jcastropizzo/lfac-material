@@ -1,0 +1,32 @@
+archivo_de_entrada	ruta	paginas	bytes	sha256	paginas_solo_imagen
+lf-g01.pdf	practicas-de-ejercicios/lf-g01.pdf	2	378598	961021604f63895699c0ab9fef3ed4386cd3c37cb3d0af2588d714024ddf56a3	
+lf-g02.pdf	practicas-de-ejercicios/lf-g02.pdf	2	367865	ed70cdf57ba79897aed07dd4e2c70e9d278d631ebba57a86fde5948ec9c3d79e	
+lf-g03.pdf	practicas-de-ejercicios/lf-g03.pdf	2	400740	857455770622f27996064eb9e9fb919647ac2cf958eccf559bc3702f84794fbf	
+lf-g04.pdf	practicas-de-ejercicios/lf-g04.pdf	2	343499	7acd81e76aa1f149d485f71388aece9316f559e71662636aaa6a2cb1cdcbfc75	
+lf-g05.pdf	practicas-de-ejercicios/lf-g05.pdf	2	419747	b86f1234771a805348b86f4ef6b95bb57fac61233a1c003f08ed4805f8fca03f	
+lf-g06.pdf	practicas-de-ejercicios/lf-g06.pdf	4	385715	36a1082fa4f084623f4aafe690618419faf99117eaeaba5c520ce7462db72e66	
+lf-g07.pdf	practicas-de-ejercicios/lf-g07.pdf	4	70514	1f0734af6c0b52f9ff582c46e59838326e1e30281dfe0bb7763ae54e7e2c6129	
+lf-g08.pdf	practicas-de-ejercicios/lf-g08.pdf	3	54277	dcde11f3ccb7e65b3a31f67c4eb4a72eaa15ed30e7f6f5abafda7c898c5ce346	
+lf-g09.pdf	practicas-de-ejercicios/lf-g09.pdf	2	42494	60cdf31e8f148f99d65eea2a8f1a4b8b36ac3604e24df47d7fe7dfe091251fc6	
+preguntas-diciembre2024.pdf	evaluaciones/preguntas-diciembre2024.pdf	3	91607	78f6f3597a213d8e17a982694c31df4518ad968ba04a122bd696ddc2495cff4c	
+lf-p00-slides.pdf	clases-practicas/lf-p00-slides.pdf	16	1869868	9040d3bf7a5e6b3580ff7a42f55e50c2076a82ed7ef13fec3b718bfa9d87c7ae	
+lf-p01-slides.pdf	clases-practicas/lf-p01-slides.pdf	44	354475	8233d708fbc35350bf655780f2140611fa5ff386b00fe908f62508e8adf5f504	41
+lf-p02-slides.pdf	clases-practicas/lf-p02-slides.pdf	36	833471	00e0e47171ff14e82de685d533cffb470e9ca44b13d7c732075c62011b49129f	
+clase_pumping 2024-2c.pdf	clases-practicas/clase_pumping 2024-2c.pdf	25	399205	13a9ca3c24f856635dbd248a5c319c2dfd719e003e8a923304de0127229694af	
+Clase_ERs (6) (1).pdf	clases-practicas/Clase_ERs (6) (1).pdf	55	329931	ef044f95ef907f494bf8484ee8886bcbf5599e00cc7bcb344e7dff3c9470f415	
+AP_2c2024.pdf	clases-practicas/AP_2c2024.pdf	60	6604295	75a1dea1e27adc9659b3f8daa24bf81ed62f83f2f101b54858e16c31c86dffd5	
+Clase_Gramatica.pdf	clases-practicas/Clase_Gramatica.pdf	109	512923	fb2d9929516d5615b6035575c98c9557119d0c21a86d0eae05efd41ae0fb07e6	
+CLASE_PR.pdf	clases-practicas/CLASE_PR.pdf	61	5235621	92399201924195a8a72d6be8609d37aaebb4d8f0a4c9d5fc6ec7d8aa822900b4	42,43,44,61
+lf-p08-apunte.pdf	clases-practicas/lf-p08-apunte.pdf	13	141408	5a8709e0dfc3465a06b0c81bb22a0617834f0b25c3a5dc663adde42f6da0e0be	
+lf-p09-slides.pdf	clases-practicas/lf-p09-slides.pdf	27	116627	90dc77a2a86e3658bf6f06ba8afb6b6da869719134fa9e7183d316b1c215b92f	
+clase-Gramaticas.pdf	clases-teoricas/clase-Gramaticas.pdf	41	518532	688af521f3ef7a55f73b40730b7037c10cf607e33b33f96e6108223ede2048b6	
+clase-AFD-AFND.pdf	clases-teoricas/clase-AFD-AFND.pdf	21	274944	4ac58e8f790233c2defc2a5f952c457cc7bf8ed6fb312bcb7bd0dbb2e5e75916	
+clase-AFNDlambda.pdf	clases-teoricas/clase-AFNDlambda.pdf	12	250702	6db01dfc79495c457a5656944716c749d8f24f6e0dfbd37263091d7e3a1d6d90	
+clase-er.pdf	clases-teoricas/clase-er.pdf	15	302253	043757004a719cb1ad0709a18f1a97c9b557b1e2211a91bf6b1e71f99766cbba	
+clasepumping.pdf	clases-teoricas/clasepumping.pdf	31	330564	b3fffda7682a96db276c4f9dbf028658a0ead7c37199b5cb8ae1904151837285	
+clase-AP-GLC.pdf	clases-teoricas/clase-AP-GLC.pdf	32	518532	7ec5f069753ec119d87359de6ed9eadcba4c98604724d312fcb59f2104ec0dfa	
+clase-LC-clausura-decision.pdf	clases-teoricas/clase-LC-clausura-decision.pdf	38	531409	5514915d6d7a00982c0a91840297a60028fd8905b32d2262e953f5f153f8eff6	
+teorica-APD.pdf	clases-teoricas/teorica-APD.pdf	37	903808	5fd398655c1939ef1424f11840afa2278e86056219dcf1738b49d7394599b142	
+teorica-MT.pdf	clases-teoricas/teorica-MT.pdf	59	812142	94879aeb48bcb66ab77aba57fc98674e42b13f02ac52f93de21d087c90f0af34	
+teorica-HALT.pdf	clases-teoricas/teorica-HALT.pdf	59	429128	3f3fec008098be8476fbabe047ed29a7c9eea6be302cdef2c037d62c41639b73	
+teorica-indecibilitad.pdf	clases-teoricas/teorica-indecibilitad.pdf	37	425646	736f5109d7b48366bc529cb37e3034bad6d6ab1bf0ce28130be45911501fd672	
