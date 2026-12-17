@@ -62,10 +62,25 @@ Los originales conservan sus nombres y bytes. Los Markdown fueron preparados con
 | --- | --- | ---: | --- | --- | --- | --- |
 | 2024-12 | Preguntas de examen final de diciembre de 2024 | 3 | [PDF](evaluaciones/preguntas-diciembre2024.pdf) | [Texto](evaluaciones/preguntas-diciembre2024.transcripcion.md) | [Resumen](evaluaciones/preguntas-diciembre2024.resumen.md) | [Solución](evaluaciones/preguntas-diciembre2024_resuelto.md) |
 
+### Finales de CubaWiki
+
+La [sección Finales de LFAC](https://www.cubawiki.com.ar/index.php/Lenguajes_Formales,_Aut%C3%B3matas_y_Computabilidad#Finales) enlaza seis fotos de exámenes (una página visible por examen). Las fotos se enlazan desde su fuente; el texto de estudio reformula los enunciados y las soluciones son independientes. Para fines de orden, se usa la fecha impresa: el examen del 16/12/2025 figura como 22/12/2025 en la wiki y 21/12/2025 en el nombre del archivo.
+
+| Fecha | Temas | Original | Texto | Solución |
+| --- | --- | --- | --- | --- |
+| 2024-12-09 | Codeterminismo y enumeraciones | [JPEG](<https://www.cubawiki.com.ar/images/1/12/Final_del_09-12-24_%28LFAC%29.jpeg>) | [Enunciado](evaluaciones/final-2024-12-09.enunciado.md) | [Solución](evaluaciones/final-2024-12-09_resuelto.md) |
+| 2024-12-16 | Complemento de AFND y códigos mínimos | [JPEG](<https://www.cubawiki.com.ar/images/a/a5/Final_del_16-12-24_%28LFAC%29.jpeg>) | [Enunciado](evaluaciones/final-2024-12-16.enunciado.md) | [Solución](evaluaciones/final-2024-12-16_resuelto.md) |
+| 2025-02-24 | Palíndromos y conjuntos c.e. | [JPEG](<https://www.cubawiki.com.ar/images/2/21/Final_del_24-02-25_%28LFAC%29.jpeg>) | [Enunciado](evaluaciones/final-2025-02-24.enunciado.md) | [Solución](evaluaciones/final-2025-02-24_resuelto.md) |
+| 2025-07-21 | Rotación de palabras y subconjuntos computables | [JPEG](<https://www.cubawiki.com.ar/images/c/cc/Final_del_21-07-25_%28LFAC%29.jpeg>) | [Enunciado](evaluaciones/final-2025-07-21.enunciado.md) | [Solución](evaluaciones/final-2025-07-21_resuelto.md) |
+| 2025-12-12 | Rotación regular y clausura c.e. | [JPEG](<https://www.cubawiki.com.ar/images/5/5e/Final_del_12-12-25_%28LFAC%29.jpeg>) | [Enunciado](evaluaciones/final-2025-12-12.enunciado.md) | [Solución](evaluaciones/final-2025-12-12_resuelto.md) |
+| 2025-12-16 | Sincronización y factorización única | [JPEG](<https://www.cubawiki.com.ar/images/0/0a/Final_del_21-12-25_%28LFAC%29.jpeg>) | [Enunciado](evaluaciones/final-2025-12-16.enunciado.md) | [Solución](evaluaciones/final-2025-12-16_resuelto.md) |
+
 ## Alcance y verificación
 
 El repositorio reúne **31 PDFs (854 páginas), 31 transcripciones, 31 resúmenes y 14 desarrollos de estudio**. Los desarrollos cubren 97 ejercicios numerados de las guías y del final.
 
-Las transcripciones retienen el texto por página, incluidos los pasos de las diapositivas con overlays. Cinco páginas ilustradas sin capa de texto tienen una nota editorial. Los diagramas y la colocación exacta de índices o exponentes se consultan en el PDF.
+Los finales de CubaWiki agregan, aparte del inventario de PDFs, seis fotos enlazadas, seis enunciados reformulados y seis desarrollos de estudio (12 ejercicios numerados).
+
+Las transcripciones de los PDFs retienen el texto por página, incluidos los pasos de las diapositivas con overlays. Cinco páginas ilustradas sin capa de texto tienen una nota editorial. Los diagramas y la colocación exacta de índices o exponentes se consultan en el PDF.
 
 El [inventario de originales](catalogo/originales.tsv) registra los tamaños y SHA-256 de los PDFs de entrada. Las discrepancias de redacción que afectan las respuestas se comentan junto al ejercicio correspondiente.
